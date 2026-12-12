@@ -200,7 +200,7 @@ assert(main.includes("hub.data(state).enabled === false"), "Engine must allow Gl
 assert(main.includes("archiveSavedSeasonHistory(state, data)"), "Snapshot must backfill saved managed-region history");
 
 const manifest = JSON.parse(fs.readFileSync("./addon.json", "utf8"));
-assert.strictEqual(manifest.id, "rlch-experimental-global-stats");
+assert.strictEqual(manifest.id, "cross-regional-stats");
 assert.strictEqual(manifest.default, false);
 assert.strictEqual(manifest.name, "Cross Regional Stats");
 assert.strictEqual(manifest.author, "Fibby");
