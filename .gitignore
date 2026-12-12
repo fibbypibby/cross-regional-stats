@@ -1,0 +1,3 @@
+assets/player-portraits/*
+!assets/player-portraits/README.txt
+!assets/player-portraits/.gitkeep

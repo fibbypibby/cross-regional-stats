@@ -1,0 +1,13 @@
+{
+  "id": "rlch-experimental-global-stats",
+  "name": "Cross Regional Stats",
+  "author": "Fibby",
+  "version": "1.8.0",
+  "description": "Experimental cross-region stat estimation with managed-region calibration and RLCH-style leaderboard GUI.",
+  "game": "0.2.0-beta.38",
+  "main": "main.js",
+  "ui": ["ui.js"],
+  "default": false,
+  "careers": ["manager", "player"],
+  "order": 100
+}
